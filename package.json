@@ -1,0 +1,12 @@
+{
+  "name": "classtracker-advisor",
+  "version": "1.0.0",
+  "private": true,
+  "main": "advisor.js",
+  "scripts": {
+    "example": "node --env-file=.env example.js"
+  },
+  "dependencies": {
+    "groq-sdk": "^1.6.0"
+  }
+}
